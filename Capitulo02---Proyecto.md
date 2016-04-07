@@ -6,14 +6,14 @@
 
 ## $ git add
   Con este comando decimos que archivos están listo para el siguiente paso
-  ### $ git add . || git add -A
+### $ git add . || git add -A
      Agrega todos los archivos no agregados
-  ### $ git add "nombre archivo"
+### $ git add "nombre archivo"
 
 ## $ git commit -m "mensaje"
   Guardamos los cambios con un mensje para identificarlos
 
 ## $ git log 
   Nos da una lista de todos nuetros commits on su respectiva información
-  ### $ git log > commit.txt
+### $ git log > commit.txt
        Imprimir todos nuestros commit en .txt
