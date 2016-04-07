@@ -17,3 +17,17 @@
   Nos da una lista de todos nuetros commits on su respectiva información
 ### $ git log > commit.txt
        Imprimir todos nuestros commit en .txt
+
+## $ git checkout 
+   Con este comando viajamos a través de nuestros commits o nuestras ramas. Commit1 <=> Commit2. Ejemplo: $ git checkout "nº commit" . Para ver los commit, $ git log
+
+## $ git reset
+   Es similar a checkout a diferencia que este elimina los commits.
+### Opción01 => $ git reset --soft "nº commit"
+   El git reset más simpley que no toca nuestro "Working Area". (No se mete en nuestro código).
+### Opción02 => $ git reset --mixed "nº commit"
+   Este git reset borra el "Staging Area", sin tocar el "Working Area"
+### Opcion03 => $ git reset --hard "nº commit"
+   Este git reset borra absolutamente todo lo que hay en el commit.
+
+## $ git help   
