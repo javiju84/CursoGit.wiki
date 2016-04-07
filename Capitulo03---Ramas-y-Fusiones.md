@@ -12,3 +12,8 @@ Es una linea de tiempo en nuestro proyecto, que nos sirve para arreglar errores,
    $ git checkout -b nombre_rama_nueva
 
 #Fusiones
+Es la creación de un nuevo commit juntando una rama con otra.
+## 1.Situarnos en la rama que va a absorber
+   $ git checkout nombre_rama
+## 2.Fusionar
+   $ git merge "nombre_rama que va a ser absorbida"
